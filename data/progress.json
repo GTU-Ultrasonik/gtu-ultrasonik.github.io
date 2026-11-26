@@ -1,5 +1,26 @@
 {
-  "published": false,
-  "updated_at": null,
-  "modules": {}
+  "published": true,
+  "updated_at": "2026-11-26T12:41:40.118677+00:00",
+  "modules": {
+    "M1": {
+      "completed": 0,
+      "total": 9
+    },
+    "M2": {
+      "completed": 0,
+      "total": 7
+    },
+    "M3": {
+      "completed": 0,
+      "total": 9
+    },
+    "M4": {
+      "completed": 0,
+      "total": 5
+    },
+    "M5": {
+      "completed": 0,
+      "total": 7
+    }
+  }
 }
